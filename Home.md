@@ -1,1 +1,1 @@
-Welcome to the MiAppRepeatedlyPass wiki!
+欢迎来到维基！
